@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "437651336433",
+    "project_id": "smartspend-dcaec",
+    "storage_bucket": "smartspend-dcaec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437651336433:android:11ec39f5d1d7b1bbbb0d50",
+        "android_client_info": {
+          "package_name": "com.smartspend.smartspend_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA31g9xaONO6UABZveGjlpqLUNir_Uv8tk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
